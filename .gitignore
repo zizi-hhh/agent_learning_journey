@@ -1,0 +1,7 @@
+# 本地密钥，绝不能上传
+.env
+
+# Python 虚拟环境和缓存
+.venv/
+__pycache__/
+*.pyc
